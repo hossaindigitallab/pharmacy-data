@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "countries": [
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd.json",
+      "version": 1
+    }
+  ]
+}
