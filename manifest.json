@@ -1,13 +1,77 @@
 {
-  "version": 3,
+  "version": 4,
   "countries": [
     {
       "code": "BD",
       "name": "Bangladesh",
-      "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd.json",
-      "pharmacyUrl": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd.json",
-      "generalUrl": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_general.json",
-      "version": 3
+      "catalogs": [
+        {
+          "id": "pharmacy",
+          "name": "Pharmacy (medicines)",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd.json",
+          "icon": "fa-prescription-bottle-medical"
+        },
+        {
+          "id": "general",
+          "name": "General / grocery",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_general.json",
+          "icon": "fa-basket-shopping"
+        },
+        {
+          "id": "hardware",
+          "name": "Hardware & sanitary",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_hardware.json",
+          "icon": "fa-screwdriver-wrench"
+        },
+        {
+          "id": "electrical",
+          "name": "Electrical",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_electrical.json",
+          "icon": "fa-bolt"
+        },
+        {
+          "id": "electronics",
+          "name": "Electronics & appliances",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_electronics.json",
+          "icon": "fa-tv"
+        },
+        {
+          "id": "computer",
+          "name": "Computer / IT",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_computer.json",
+          "icon": "fa-computer"
+        },
+        {
+          "id": "stationery",
+          "name": "Stationery & office",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_stationery.json",
+          "icon": "fa-pen"
+        },
+        {
+          "id": "household",
+          "name": "Household & crockery",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_household.json",
+          "icon": "fa-utensils"
+        },
+        {
+          "id": "footwear",
+          "name": "Footwear",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_footwear.json",
+          "icon": "fa-shoe-prints"
+        },
+        {
+          "id": "mobile",
+          "name": "Mobile & accessories",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_mobile.json",
+          "icon": "fa-mobile-screen"
+        },
+        {
+          "id": "auto",
+          "name": "Auto / motorcycle parts",
+          "url": "https://raw.githubusercontent.com/hossaindigitallab/pharmacy-data/main/bd_auto.json",
+          "icon": "fa-motorcycle"
+        }
+      ]
     }
   ]
 }
